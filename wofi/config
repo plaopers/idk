@@ -1,0 +1,14 @@
+show=drun
+term=kitty
+show_all=true
+gtk_dark=false
+location=bottom
+insensitive=false
+allow_markup=true
+allow_images=true
+line_wrap=word
+lines=4
+width=250
+no_actions=false
+prompt= SEARCH GAGO
+hide_scroll=true
